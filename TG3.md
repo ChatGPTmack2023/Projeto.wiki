@@ -1,3 +1,2 @@
 
-![TG3](https://user-images.githubusercontent.com/126531573/227818362-01cc601d-d043-45d8-8a37-cb8aa129e19b.jpg)
-
+![tg3](https://user-images.githubusercontent.com/126531573/229134165-8aaf0579-d16c-421e-aa8c-17b40abdde63.jpg)
